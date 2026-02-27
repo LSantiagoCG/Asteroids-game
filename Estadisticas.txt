@@ -1,0 +1,3 @@
+Nombre del jugador: €±m
+Asteroides creados: 7   Asteroides destruidos:  5
+Tiempo total de juego: 7 segundos   Balas disparadas:  10
